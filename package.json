@@ -1,0 +1,15 @@
+{
+  "name": "instachat",
+  "version": "2.0.0",
+  "description": "Instagram comment-to-DM automation: replies to comments, DMs a resource, and optionally gates it behind a follow check with an \"I'm following\" button. Netlify Functions + Blobs, official Instagram API.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "netlify dev",
+    "test": "node test/e2e.mjs",
+    "deploy": "netlify deploy --prod"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.4"
+  }
+}
